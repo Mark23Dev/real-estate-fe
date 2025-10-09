@@ -1,3 +1,5 @@
+
+
 const HeroSection = () => {
   return (
     <section className="relative bg-[#0E0E10] text-white overflow-hidden">
@@ -63,6 +65,7 @@ const HeroSection = () => {
           </div>
         </div>
       </div>
+
 
       {/* Subtle background gradient */}
       <div className="absolute inset-0 bg-gradient-to-t from-[#121212] via-transparent to-transparent pointer-events-none" />
